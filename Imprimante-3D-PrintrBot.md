@@ -1,6 +1,6 @@
-# Bienvenue sur le sujet imprimante 3D - PrintrBot !
+# PrintrBot simple metal - Qu'est-ce que c'est !
 
-Nous avons acheté une PrintrBot simple en métal, qu'est-ce que c'est ?
+Nous avons acheté une PrintrBot simple en métal.
 
 <img src="http://3k8g8c3p564l1zjnb621d3aoii6.wpengine.netdna-cdn.com/wp-content/uploads/2014/10/B00XY76YE2.jpg" width="400">
 
