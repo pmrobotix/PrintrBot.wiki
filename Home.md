@@ -10,9 +10,10 @@ Nous avons acheté une PrintrBot simple en métal et voici toutes les informatio
 # Avant d'acheter une imprimante 3D
 [http://printrbot.com/2015/06/02/before-you-buy-a-printrbot/](http://printrbot.com/2015/06/02/before-you-buy-a-printrbot/)
 
-# Les logiciels pour imprimante
+# Les logiciels pour imprimante 3D
 ## Cura (gratuit)
 * Download : [cura-software](https://ultimaker.com/en/products/cura-software)
+* Guide en français : [Cura pour PrintrBot](http://bulbzone.net/guide-de-demarrage-printrbot-simple/)
 * Guide : [wiki.ultimaker.com](http://wiki.ultimaker.com/Cura)
 
 ## Repetier (gratuit)
