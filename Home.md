@@ -50,9 +50,9 @@ Une liste plus complète ici : [Choisir son filament](http://www.additiverse.com
 Type de filament | Couleur | Température recommendée | Plage de température | Caractéristiques 
 ------------ | ------------- | ------------- | ------------- | ------------- 
 **PLA** | Noir | 195c | 190c - 210c | -
-**PLA** | Autre couleurs | 210c | 205c - 220c | -
+**PLA** | Autres couleurs | 210c | 205c - 220c | -
 **PLA Glow-in-the-Dark** | Bleu| 190c | 185c - 205c | -
-[**PLA + PHA**](http://colorfabb.com/pla-pha) | Toute couleurs | 190c | 190c - 210c | Vitesse d’impression: 40 - 100 mm/s ; Température plateau chauffant: 50-60C 
+[**PLA + PHA**](http://colorfabb.com/pla-pha) | Toutes couleurs | 190c | 190c - 210c | Vitesse d’impression: 40 - 100 mm/s ; Température plateau chauffant: 50-60C 
 [**PLA + fibre de carbon**](http://colorfabb.com/xt-cf20) | Noir | 245c | 240c - 260c | - 
 [**TPE Ninjaflex Semiflex**](http://bulbzone.net/boutique/filament/3852/) | Noir "Midnight" | 215c | 210 - 225c | Vitesse d’impression : 30 mm/s ; Température plateau chauffant: 20-50C 
 
