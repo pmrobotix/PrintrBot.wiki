@@ -27,8 +27,35 @@ Nous avons acheté une PrintrBot simple en métal.
 * Getting Started Guide [https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf](https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf)
 * Printrbot Simple (Model 1403) [https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-](https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-)
 
-# Les type de filaments et leurs temperatures 
-TODO tableau, calcul longueur
+# Filaments
+## Les type de filaments
+* PLA, issu d'amidon de maïs, présente l'avantage d'être biodégradable, c'est un bioplastique.
+ * PLA Glow-in-the-Dark : matériau phosphorescent
+ * PLA Photochromatique : les couleurs changent lorsque l’objet est exposé à la lumière UV, comme la lumière du soleil
+ * PLA étincelle (Sparky) : filament contenant des paillettes
+ * PLA + PHA : Le PHA, polyhydroxyalcanoate, est, comme le PLA, un bio-polyester, de sorte que le mélange reste 100% biodégradable, il améliore la robustesse du PLA
+ * PLA + fibre de carbon : PLA mélangé avec 15% de fibres de carbone. Il est conçu pour imprimer des pièces ultra-rigides, légères et solides (ColorFabb XT-CF20)
+ * PLA + bois
+ * PLA + bambou
+ * PLA + Brique 
+* ABS, acrylonitrile butadiène styrène ou ABS est un polymère thermoplastique présentant une bonne tenue aux chocs, relativement rigide, léger et pouvant être moulé.
+* Spéciaux
+  * Ninjaflex : TPE (élastomère thermoplastique), très souple, les impressions 3D en TPE peuvent facilement être pliées, elles reviendront à leur forme initiale.
+
+Une liste plus complète ici : [Choisir son filament](http://www.additiverse.com/actualites/2015-01-18/comment-choisir-son-filament-pour-son-imprimante-3d)
+
+## Les températures
+
+Type de filament | Coleur | Temperature recommendée | plage de température | Caractéristiques 
+------------ | ------------- | ------------- | ------------- | ------------- 
+PLA | Noir | 195c | 190c - 210c | -
+PLA | Autre couleurs | 210c | 205c - 220c | -
+PLA Glow-in-the-Dark | Bleu| 190c | 185c - 205c | -
+[PLA + PHA](http://colorfabb.com/pla-pha) | Toute couleurs | 190c | 190c - 210c | Vitesse d’impression: 40 - 100 mm/s ; Température plateau chauffant: 50-60C 
+[PLA + fibre de carbon](http://colorfabb.com/xt-cf20) | Noir | 245c | 240c - 260c | - 
+[TPE Ninjaflex Semiflex](http://bulbzone.net/boutique/filament/3852/) | Noir "Midnight" | 215c | 210 - 225c | Vitesse d’impression : 30 mm/s ; Température plateau chauffant: 20-50C 
+
+## Calcul poids-longueur
 
 # Les upgrades possibles
 ## Quelques pièces pour optimisation
