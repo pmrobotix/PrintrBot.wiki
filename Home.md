@@ -120,6 +120,7 @@ TODO
 # Best practices - liens
 * [how-to-succeed-when-printing-in-pla](http://www.matterhackers.com/articles/how-to-succeed-when-printing-in-pla)
 * [30-getting-better-prints](http://support.3dverkstan.se/article/30-getting-better-prints)
+* [Réussir la première couche](https://www.simplify3d.com/support/tutorials/perfecting-the-first-layer/)
 
 # Liens vers les sites d'objets 3D (fichiers stl)
 * [thingiverse](http://www.thingiverse.com/)
@@ -133,3 +134,4 @@ TODO
 # References
 * [Aide pour github wiki](https://guides.github.com/features/mastering-markdown/)
 * [Comment-choisir-son-filament-pour-son-imprimante-3d](http://www.additiverse.com/actualites/2015-01-18/comment-choisir-son-filament-pour-son-imprimante-3d)
+* [Wiki G-Code reference](http://reprap.org/wiki/G-code)
