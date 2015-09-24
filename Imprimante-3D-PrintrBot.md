@@ -25,7 +25,7 @@ Nous avons acheté une PrintrBot simple en métal.
 * Getting Started Guide [https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf](https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf)
 * Printrbot Simple (Model 1403) [https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-](https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-)
 
-# Les type de filaments et leurs temperatures adequat
+# Les type de filaments et leurs temperatures 
 TODO tableau, calcul longueur
 
 # Les upgrades possibles
