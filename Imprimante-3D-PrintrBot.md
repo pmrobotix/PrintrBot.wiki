@@ -1,6 +1,6 @@
 # PrintrBot simple metal - Qu'est-ce que c'est ?
 
-Nous avons acheté une PrintrBot simple en métal.
+Nous avons acheté une PrintrBot simple en métal et voici toutes les informations que nous avons pu récolter au fur et à mesure de nos tests.
 
 <img src="http://3k8g8c3p564l1zjnb621d3aoii6.wpengine.netdna-cdn.com/wp-content/uploads/2014/10/B00XY76YE2.jpg" width="400">
 
@@ -46,46 +46,77 @@ Une liste plus complète ici : [Choisir son filament](http://www.additiverse.com
 
 ## Les températures
 
-Type de filament | Coleur | Temperature recommendée | plage de température | Caractéristiques 
+Type de filament | Couleur | Température recommendée | Plage de température | Caractéristiques 
 ------------ | ------------- | ------------- | ------------- | ------------- 
 **PLA** | Noir | 195c | 190c - 210c | -
-**PLA **| Autre couleurs | 210c | 205c - 220c | -
+**PLA** | Autre couleurs | 210c | 205c - 220c | -
 **PLA Glow-in-the-Dark** | Bleu| 190c | 185c - 205c | -
 [**PLA + PHA**](http://colorfabb.com/pla-pha) | Toute couleurs | 190c | 190c - 210c | Vitesse d’impression: 40 - 100 mm/s ; Température plateau chauffant: 50-60C 
 [**PLA + fibre de carbon**](http://colorfabb.com/xt-cf20) | Noir | 245c | 240c - 260c | - 
 [**TPE Ninjaflex Semiflex**](http://bulbzone.net/boutique/filament/3852/) | Noir "Midnight" | 215c | 210 - 225c | Vitesse d’impression : 30 mm/s ; Température plateau chauffant: 20-50C 
 
 ## Calcul poids-longueur
+_[Référence et calcul de votre longueur restante](http://www.filimprimante3d.fr/content/10-longueur-des-filaments)_
 
-# Les upgrades possibles
-## Quelques pièces pour optimisation
+* Bobine 500g PLA 1.75 mm  : 175 mètres
+* Bobine 500g ABS 1.75 mm  : 205 mètres
+* Bobine 500g Flex 1.75 mm : 182 mètres
+
+# Les upgrades PrintrBot possibles
+## Quelques pièces importantes pour optimiser votre PrintrBot Simple Metal
+
+* Améliorer la ventilation sans refroidir la buse d'impression
+ * [Cooling fan - Intake Velocity Stack!](http://www.thingiverse.com/thing:607836)
+ * [Improved Printrbot Fan Duct](http://www.thingiverse.com/thing:356001) ([Attention version corrigée ici, voir les commentaires](http://hmfpa.org/file/perm/ShroudModified.STL))
+
+<img src="http://thingiverse-production-new.s3.amazonaws.com/renders/12/51/63/54/e1/Zoom_preview_featured.jpg" width="100">
+<img src="http://thingiverse-production-new.s3.amazonaws.com/renders/10/c5/5e/05/41/DSC07722_preview_featured.jpg" width="100">
+
+* Des pieds flexibles pour minimiser le bruit
+ * [PrintrBot Simple Metal Small Feet (PLA)](http://www.thingiverse.com/thing:332578)
+_Attention: le poids de la bobine à tendance à les écraser_
+ * [Printrbot Simple Metal - Ninjaflex Feet](http://www.thingiverse.com/thing:591030)
+
+<img src="http://thingiverse-production-new.s3.amazonaws.com/renders/7d/cb/ca/e8/3b/20140515IMG_3955_preview_featured.jpg" width="100">
+<img src="http://thingiverse-production-new.s3.amazonaws.com/renders/e8/9b/cd/13/61/IMG_20141212_195721261_preview_featured.jpg" width="100">
+
+* Tenir les cables
+ * [Printrbot Cable Straps](http://www.thingiverse.com/thing:356011)
+
+<img src="http://thingiverse-production-new.s3.amazonaws.com/renders/a2/61/24/c9/ce/pb_pla2_preview_featured.jpg" width="100">
+
 
 ## Upgrade matériel
-
+* Axe X : [http://printrbot.com/shop/simple-x-axis-upgrade/](http://printrbot.com/shop/simple-x-axis-upgrade/)
+* Axe Y : [http://printrbot.com/shop/play-y-axis-upgrade-heated-bed-optional/](http://printrbot.com/shop/play-y-axis-upgrade-heated-bed-optional/)
+* Axe Z : [http://printrbot.com/shop/simple-super-z-upgrade/](http://printrbot.com/shop/simple-super-z-upgrade/)
+* Embouts de diamètre différents : [http://printrbot.com/shop/tip-6-pack/](http://printrbot.com/shop/tip-6-pack/)
 
 # Quelques explications utiles
+TODO
 auto leveling
 start end gcode
 Horizontal Size Compensation
 
 # Quelques astuces
+TODO
 
 # Comment lisser les pièces ?
+TODO
 
-# Best practices
-http://www.matterhackers.com/articles/how-to-succeed-when-printing-in-pla
-http://support.3dverkstan.se/article/30-getting-better-prints
+# Best practices - liens
+* [how-to-succeed-when-printing-in-pla](http://www.matterhackers.com/articles/how-to-succeed-when-printing-in-pla)
+* [30-getting-better-prints](http://support.3dverkstan.se/article/30-getting-better-prints)
 
-
-# Liens vers les sites d'objets (fichiers stl)
-http://www.thingiverse.com/
-https://cults3d.com/
-https://www.youmagine.com/
-https://pinshape.com/
-https://cubehero.com/
-http://www.fabster.com/
-https://grabcad.com (avec source)
+# Liens vers les sites d'objets 3D (fichiers stl)
+* [thingiverse](http://www.thingiverse.com/)
+* [cults3d](https://cults3d.com/)
+* [youmagine](https://www.youmagine.com/)
+* [pinshape](https://pinshape.com/)
+* [cubehero](https://cubehero.com/)
+* [fabster](http://www.fabster.com/)
+* [grabcad (avec sources)](https://grabcad.com (avec source))
 
 # References
 * [Aide pour github wiki](https://guides.github.com/features/mastering-markdown/)
-* http://www.additiverse.com/actualites/2015-01-18/comment-choisir-son-filament-pour-son-imprimante-3d
+* [Comment-choisir-son-filament-pour-son-imprimante-3d](http://www.additiverse.com/actualites/2015-01-18/comment-choisir-son-filament-pour-son-imprimante-3d)
