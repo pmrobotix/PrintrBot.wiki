@@ -20,6 +20,8 @@ Nous avons acheté une PrintrBot simple en métal.
 * Tutoriaux : http://www.repetier.com/tutorials/
 
 ## Simplify3D (payant)
+* Download : https://www.simplify3d.com/
+* Tutoriaux : https://www.simplify3d.com/support/tutorials/
 
 # Pour démarrer avec votre PrintrBot
 * Getting Started Guide [https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf](https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf)
