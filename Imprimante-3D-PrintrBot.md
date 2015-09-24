@@ -85,6 +85,13 @@ _Attention: le poids de la bobine à tendance à les écraser_
 
 <img src="http://thingiverse-production-new.s3.amazonaws.com/renders/a2/61/24/c9/ce/pb_pla2_preview_featured.jpg" width="100">
 
+* Imprimer en NinjaFlex
+ * [PrintrBot Metal NinjaFlex adapter](http://www.thingiverse.com/thing:439617)
+ * [Guide For Ninjaflex on printrbot simple (1405)](http://www.thingiverse.com/thing:422289)
+
+<img src="http://thingiverse-production-new.s3.amazonaws.com/renders/63/0b/cf/79/8b/IMG_20140824_181935327_preview_featured.jpg" width="100">
+<img src="http://thingiverse-production-new.s3.amazonaws.com/renders/4d/85/84/38/6b/IMG_20150109_213524_preview_featured.jpg" width="100">
+
 
 ## Upgrade matériel
 * Axe X : [http://printrbot.com/shop/simple-x-axis-upgrade/](http://printrbot.com/shop/simple-x-axis-upgrade/)
