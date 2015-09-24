@@ -93,6 +93,10 @@ _Attention: le poids de la bobine à tendance à les écraser_
 <img src="http://thingiverse-production-new.s3.amazonaws.com/renders/63/0b/cf/79/8b/IMG_20140824_181935327_preview_featured.jpg" width="100">
 <img src="http://thingiverse-production-new.s3.amazonaws.com/renders/4d/85/84/38/6b/IMG_20150109_213524_preview_featured.jpg" width="100">
 
+* Support de bobine situé en bas (pour éviter les tremblements avec un poids en hauteur, merci Bulbzone ;)
+ * [Spool Holder for Printrbot Simple Metal](https://www.youmagine.com/designs/spool-holder-for-printrbot-simple-metal)
+
+<img src="https://d36c0vbvwjb9cx.cloudfront.net/uploads/image/file/66141/small_photo_3.JPG" width="100">
 
 ## Upgrade matériel
 * [Utiliser le plateau Zebra](http://bulbzone.net/tutos/guide-dutilisation-du-plateau-zebra/)
