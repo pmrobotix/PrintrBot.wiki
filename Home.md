@@ -95,9 +95,10 @@ _Attention: le poids de la bobine à tendance à les écraser_
 
 
 ## Upgrade matériel
-* Axe X : [http://printrbot.com/shop/simple-x-axis-upgrade/](http://printrbot.com/shop/simple-x-axis-upgrade/)
-* Axe Y : [http://printrbot.com/shop/play-y-axis-upgrade-heated-bed-optional/](http://printrbot.com/shop/play-y-axis-upgrade-heated-bed-optional/)
-* Axe Z : [http://printrbot.com/shop/simple-super-z-upgrade/](http://printrbot.com/shop/simple-super-z-upgrade/)
+* [Utiliser le plateau Zebra](http://bulbzone.net/tutos/guide-dutilisation-du-plateau-zebra/)
+* Agrandir l'axe X : [http://printrbot.com/shop/simple-x-axis-upgrade/](http://printrbot.com/shop/simple-x-axis-upgrade/)
+* Agrandir l'axe Y : [http://printrbot.com/shop/play-y-axis-upgrade-heated-bed-optional/](http://printrbot.com/shop/play-y-axis-upgrade-heated-bed-optional/)
+* Agrandir l'axe Z : [http://printrbot.com/shop/simple-super-z-upgrade/](http://printrbot.com/shop/simple-super-z-upgrade/)
 * Embouts de diamètre différents : [http://printrbot.com/shop/tip-6-pack/](http://printrbot.com/shop/tip-6-pack/)
 
 # Quelques explications utiles
