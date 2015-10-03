@@ -22,7 +22,18 @@ Nous avons acheté une PrintrBot simple en métal et voici toutes les informatio
 
 ## Simplify3D (payant)
 * Download : https://www.simplify3d.com/
-* Tutoriaux : https://www.simplify3d.com/support/tutorials/
+* Définition des paramètres : http://jinschoi.github.io/simplify3d-docs/
+* Tutoriaux : https://www.simplify3d.com/support/tutorials/ et 
+* Quelques avantages
+ * Extruder multiplier; extruder width; 
+ * Coast at end : permet de stopper l'extrusion pour enlever la pression de la buse
+ * Retraction vertical lift
+ * First layer settings (height, Width, Speed)
+ * Optimize start points
+ * Support
+ * [horizontal size compensation](https://forum.simplify3d.com/viewtopic.php?f=8&t=2042) : permet d'adapter la tolérance entre les éléments à imprimer
+ * [Multi part printing](https://www.simplify3d.com/support/tutorials/multi-part-printing/)
+ * Bridging specific settings 
 
 # Pour démarrer avec votre PrintrBot
 * Getting Started Guide [https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf](https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf)
