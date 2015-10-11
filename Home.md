@@ -34,6 +34,7 @@ Nous avons acheté une PrintrBot simple en métal et voici toutes les informatio
  * [horizontal size compensation](https://forum.simplify3d.com/viewtopic.php?f=8&t=2042) : permet d'adapter la tolérance entre les éléments à imprimer
  * [Multi part printing](https://www.simplify3d.com/support/tutorials/multi-part-printing/)
  * Bridging specific settings 
+ * Le mode d'impression "vase" : Layer > Single outline corkscrew printing mode
 
 # Pour démarrer avec votre PrintrBot
 * Getting Started Guide [https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf](https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf)
@@ -122,18 +123,21 @@ auto leveling
 start end gcode
 Horizontal Size Compensation
 
+# Best practices - liens
+* [how-to-succeed-when-printing-in-pla](http://www.matterhackers.com/articles/how-to-succeed-when-printing-in-pla)
+* [30-getting-better-prints](http://support.3dverkstan.se/article/30-getting-better-prints)
+* [Réussir la première couche](https://www.simplify3d.com/support/tutorials/perfecting-the-first-layer/)
+
+
 # Quelques astuces
 TODO
 
 # Comment lisser les pièces ?
 TODO
 
-# Best practices - liens
-* [how-to-succeed-when-printing-in-pla](http://www.matterhackers.com/articles/how-to-succeed-when-printing-in-pla)
-* [30-getting-better-prints](http://support.3dverkstan.se/article/30-getting-better-prints)
-* [Réussir la première couche](https://www.simplify3d.com/support/tutorials/perfecting-the-first-layer/)
 
-# Liens vers les sites d'objets 3D (fichiers stl)
+# Références 
+## vers les sites d'objets 3D (fichiers stl)
 * [thingiverse](http://www.thingiverse.com/)
 * [cults3d](https://cults3d.com/)
 * [youmagine](https://www.youmagine.com/)
@@ -142,7 +146,7 @@ TODO
 * [fabster](http://www.fabster.com/)
 * [grabcad (avec sources)](https://grabcad.com (avec source))
 
-# References
+## Autres
 * [Aide pour github wiki](https://guides.github.com/features/mastering-markdown/)
 * [Comment-choisir-son-filament-pour-son-imprimante-3d](http://www.additiverse.com/actualites/2015-01-18/comment-choisir-son-filament-pour-son-imprimante-3d)
 * [Wiki G-Code reference](http://reprap.org/wiki/G-code)
