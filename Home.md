@@ -1,4 +1,7 @@
-# Imprimante 3D - PrintrBot simple metal - Qu'est-ce que c'est ?
+# Sommaire
+1. Imprimante 3D - Qu'est-ce que c'est ?
+
+# Imprimante 3D - Qu'est-ce que c'est ?
 
 Nous avons acheté une PrintrBot simple en métal et voici toutes les informations que nous avons pu récolter au fur et à mesure de nos tests.
 
@@ -129,8 +132,9 @@ Horizontal Size Compensation
 * [Réussir la première couche](https://www.simplify3d.com/support/tutorials/perfecting-the-first-layer/)
 
 
-# Quelques astuces
-TODO
+# Quelques astuces concrètes
+* Toujours effectuer une origine (home) de tous les axes (X Y Z) à chaque démarrage. Ceci peut être ajouté dans le gcode de démarrage (start gcode).
+
 
 # Comment lisser les pièces ?
 TODO
