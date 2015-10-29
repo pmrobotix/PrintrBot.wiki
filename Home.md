@@ -6,6 +6,11 @@
 Nous avons acheté une PrintrBot simple en métal et voici toutes les informations que nous avons pu récolter au fur et à mesure de nos tests.
 
 <img src="http://3k8g8c3p564l1zjnb621d3aoii6.wpengine.netdna-cdn.com/wp-content/uploads/2014/10/B00XY76YE2.jpg" width="400">
+![](https://pmrobotix.github.io/wiki-images/PrintrBotSimpleMetal.jpg)
+
+![](https://pmrobotix.github.io/wiki-images/PrintrBotPlus-2-378x378.jpg)
+
+
 
 * [Lien d'achat vers Bulbzone.net](http://bulbzone.net/boutique/impression3d/imprimante-3d/printrbot-simple-metal-assemblee-avec-plateau-chauffant/)
 * [Lien vers le site constructeur](http://printrbot.com/product-category/3d-printers/simple-metal/)
