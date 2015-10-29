@@ -10,7 +10,7 @@ Nous avons acheté une PrintrBot simple en métal et voici toutes les informatio
 
 ![](https://pmrobotix.github.io/wiki-images/PrintrBotPlus-2-378x378.jpg)
 
-
+https://pmrobotix.github.io/wiki-images/Plus-1504-Heated-Bed-Front1-510x510.jpg
 
 * [Lien d'achat vers Bulbzone.net](http://bulbzone.net/boutique/impression3d/imprimante-3d/printrbot-simple-metal-assemblee-avec-plateau-chauffant/)
 * [Lien vers le site constructeur](http://printrbot.com/product-category/3d-printers/simple-metal/)
