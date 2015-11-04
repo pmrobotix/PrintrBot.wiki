@@ -1,16 +1,21 @@
 # Sommaire
-1. Imprimante 3D - Qu'est-ce que c'est ?
+1. [Imprimante3D - Qu'est-ce que c'est ?](https://github.com/pmrobotix/PrintrBot/wiki/Home/_edit#imprimante3d---quest-ce-que-cest-)
+2. [Avant d'acheter une imprimante 3D](https://github.com/pmrobotix/PrintrBot/wiki/Home/_edit#avant-dacheter-une-imprimante-3d)
 
-# Imprimante 3D - Qu'est-ce que c'est ?
 
-Nous avons acheté une PrintrBot simple en métal et voici toutes les informations que nous avons pu récolter au fur et à mesure de nos tests.
+# Imprimante3D - Qu'est-ce que c'est ?
 
-<img src="http://3k8g8c3p564l1zjnb621d3aoii6.wpengine.netdna-cdn.com/wp-content/uploads/2014/10/B00XY76YE2.jpg" width="400">
-![](https://pmrobotix.github.io/wiki-images/PrintrBotSimpleMetal.jpg)
+Nous avons acheté :
+* une PrintrBot simple en métal avec plateau chauffant
+
+<img src="http://3k8g8c3p564l1zjnb621d3aoii6.wpengine.netdna-cdn.com/wp-content/uploads/2014/10/B00XY76YE2.jpg" width="378">
+
+* une PrintrBot Plus en métal avec plateau chauffant
 
 ![](https://pmrobotix.github.io/wiki-images/PrintrBotPlus-2-378x378.jpg)
+<img src="https://pmrobotix.github.io/wiki-images/Plus-1504-Heated-Bed-Front1-510x510.jpg" width="378">
 
-https://pmrobotix.github.io/wiki-images/Plus-1504-Heated-Bed-Front1-510x510.jpg
+et voici ci-dessous toutes les informations que nous avons pu récolter au fur et à mesure de nos tests.
 
 * [Lien d'achat vers Bulbzone.net](http://bulbzone.net/boutique/impression3d/imprimante-3d/printrbot-simple-metal-assemblee-avec-plateau-chauffant/)
 * [Lien vers le site constructeur](http://printrbot.com/product-category/3d-printers/simple-metal/)
