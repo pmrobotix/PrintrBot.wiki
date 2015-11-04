@@ -8,12 +8,12 @@
 Nous avons acheté :
 * une PrintrBot simple en métal avec plateau chauffant
 
-<img src="http://3k8g8c3p564l1zjnb621d3aoii6.wpengine.netdna-cdn.com/wp-content/uploads/2014/10/B00XY76YE2.jpg" width="378">
+<img src="http://3k8g8c3p564l1zjnb621d3aoii6.wpengine.netdna-cdn.com/wp-content/uploads/2014/10/B00XY76YE2.jpg" width="300">
 
 * une PrintrBot Plus en métal avec plateau chauffant
 
-![](https://pmrobotix.github.io/wiki-images/PrintrBotPlus-2-378x378.jpg)
-<img src="https://pmrobotix.github.io/wiki-images/Plus-1504-Heated-Bed-Front1-510x510.jpg" width="378">
+<img src="https://pmrobotix.github.io/wiki-images/PrintrBotPlus-2-378x378.jpg" width="300">
+<img src="https://pmrobotix.github.io/wiki-images/Plus-1504-Heated-Bed-Front1-510x510.jpg" width="300">
 
 et voici ci-dessous toutes les informations que nous avons pu récolter au fur et à mesure de nos tests.
 
