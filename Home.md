@@ -28,6 +28,10 @@ https://pmrobotix.github.io/wiki-images/Plus-1504-Heated-Bed-Front1-510x510.jpg
 * Download : http://www.repetier.com/downloads/
 * Tutoriaux : http://www.repetier.com/tutorials/
 
+## Octoprint (using a Raspberry Pi)
+* Download : http://octoprint.org/
+* Tutoriaux : http://www.tested.com/tech/3d-printing/464412-setting-3d-print-server-printrbot-simple-metal-using-octopi/
+
 ## Simplify3D (payant)
 * Download : https://www.simplify3d.com/
 * Définition des paramètres : http://jinschoi.github.io/simplify3d-docs
@@ -43,6 +47,7 @@ https://pmrobotix.github.io/wiki-images/Plus-1504-Heated-Bed-Front1-510x510.jpg
  * [Multi part printing](https://www.simplify3d.com/support/tutorials/multi-part-printing/)
  * Bridging specific settings 
  * Le mode d'impression "vase" : Layer > Single outline corkscrew printing mode
+
 
 # Pour démarrer avec votre PrintrBot
 * Getting Started Guide [https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf](https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf)
