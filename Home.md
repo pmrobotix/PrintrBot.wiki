@@ -1,6 +1,7 @@
 # Sommaire
 1. [Imprimante3D - Qu'est-ce que c'est ?](https://github.com/pmrobotix/PrintrBot/wiki/Home/_edit#imprimante3d---quest-ce-que-cest-)
-2. [Avant d'acheter une imprimante 3D](https://github.com/pmrobotix/PrintrBot/wiki/Home/_edit#avant-dacheter-une-imprimante-3d)
+1. [Avant d'acheter une imprimante 3D](https://github.com/pmrobotix/PrintrBot/wiki/Home/_edit#avant-dacheter-une-imprimante-3d)
+1. [Les logiciels pour imprimante 3D](https://github.com/pmrobotix/PrintrBot/wiki/Home/_edit#les-logiciels-pour-imprimante-3d)
 
 
 # Imprimante3D - Qu'est-ce que c'est ?
@@ -58,8 +59,8 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
 * Getting Started Guide [https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf](https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf)
 * Printrbot Simple (Model 1403) [https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-](https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-)
 
-# Filaments
-## Les type de filaments
+# Les différents filaments
+## Les types de filaments
 * **PLA**, issu d'amidon de maïs, présente l'avantage d'être biodégradable, c'est un bioplastique.
  * **PLA phosphorescent (Glow-in-the-Dark)** : matériau phosphorescent
  * **PLA Photochromatique** : les couleurs changent lorsque l’objet est exposé à la lumière UV, comme la lumière du soleil
@@ -73,7 +74,7 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
 * Spéciaux
   * **Ninjaflex TPE (élastomère thermoplastique)**, très souple, les impressions 3D en TPE peuvent facilement être pliées, elles reviendront à leur forme initiale.
 
-Une liste plus complète ici : [Choisir son filament](http://www.additiverse.com/actualites/2015-01-18/comment-choisir-son-filament-pour-son-imprimante-3d)
+Une liste plus complète est disponible ici : [Choisir son filament](http://www.additiverse.com/actualites/2015-01-18/comment-choisir-son-filament-pour-son-imprimante-3d)
 
 ## Les températures
 
@@ -154,6 +155,8 @@ Horizontal Size Compensation
 # Comment lisser les pièces ?
 TODO
 
+# Créer vos fichiers 3D
+TODO
 
 # Références 
 ## vers les sites d'objets 3D (fichiers stl)
