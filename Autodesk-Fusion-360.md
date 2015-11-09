@@ -4,4 +4,5 @@
 
 # Tutoriaux vidéo
 
-* [Get Started with Fusion 360 - Part 1](https://www.youtube.com/watch?v=QdoUkJ7SY-8)
+* [Tutoriel Fusion 360 en Français](https://www.youtube.com/playlist?list=PLAQfn-QKbiAmAgnF3avMwwuiOQ1H8pLFk)
+* [Get Started with Fusion 360 in english](https://www.youtube.com/playlist?list=PLmA_xUT-8UlJHEjhbzUowAKzlgq_cV5Z7)
