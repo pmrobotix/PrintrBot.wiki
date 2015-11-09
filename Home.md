@@ -1,5 +1,5 @@
 # Sommaire
-1. [Imprimante3D - Qu'est-ce que c'est ?](#imprimante3d---quest-ce-que-cest-)
+1. [Imprimante 3D - Qu'est-ce que c'est ?](#imprimante-3d---quest-ce-que-cest-)
 1. [Avant d'acheter une imprimante 3D](#avant-dacheter-une-imprimante-3d)
 1. [Les logiciels pour imprimante 3D](#les-logiciels-pour-imprimante-3d)
 1. [Pour démarrer avec votre PrintrBot](#pour-d%C3%A9marrer-avec-votre-printrbot)
@@ -10,7 +10,7 @@
 1. [Créer vos fichiers 3D](#cr%C3%A9er-vos-fichiers-3d)
 1. [Références et sites d'objets 3D](#r%C3%A9f%C3%A9rences)
 
-# Imprimante3D - Qu'est-ce que c'est ?
+# Imprimante 3D - Qu'est-ce que c'est ?
 
 Nous avons acheté :
 * une PrintrBot simple en métal avec plateau chauffant
