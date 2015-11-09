@@ -1,8 +1,14 @@
 # Sommaire
-1. [Imprimante3D - Qu'est-ce que c'est ?](https://github.com/pmrobotix/PrintrBot/wiki/Home/_edit#imprimante3d---quest-ce-que-cest-)
-1. [Avant d'acheter une imprimante 3D](https://github.com/pmrobotix/PrintrBot/wiki/Home/_edit#avant-dacheter-une-imprimante-3d)
-1. [Les logiciels pour imprimante 3D](https://github.com/pmrobotix/PrintrBot/wiki/Home/_edit#les-logiciels-pour-imprimante-3d)
-
+1. [Imprimante3D - Qu'est-ce que c'est ?](#imprimante3d---quest-ce-que-cest-)
+1. [Avant d'acheter une imprimante 3D](#avant-dacheter-une-imprimante-3d)
+1. [Les logiciels pour imprimante 3D](#les-logiciels-pour-imprimante-3d)
+1. [Pour démarrer avec votre PrintrBot](#pour-d%C3%A9marrer-avec-votre-printrbot)
+1. [Les différents filaments](#les-diff%C3%A9rents-filaments)
+1. [Les upgrades printrbot possibles](#les-upgrades-printrbot-possibles)
+1. [Bonnes pratiques](#best-practices---liens)
+1. [Quelques astuces concrètes](#quelques-astuces-concr%C3%A8tes)
+1. [Créer vos fichiers 3D](#cr%C3%A9er-vos-fichiers-3d)
+1. [Références et sites d'objets 3D](#r%C3%A9f%C3%A9rences)
 
 # Imprimante3D - Qu'est-ce que c'est ?
 
@@ -156,6 +162,8 @@ Horizontal Size Compensation
 TODO
 
 # Créer vos fichiers 3D
+
+* [Autodesk Fusion 360](Autodesk-Fusion-360)
 TODO
 
 # Références 
