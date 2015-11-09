@@ -3,7 +3,7 @@
 1. [Avant d'acheter une imprimante 3D](#avant-dacheter-une-imprimante-3d)
 1. [Les logiciels pour imprimante 3D](#les-logiciels-pour-imprimante-3d)
 1. [Pour démarrer avec votre PrintrBot](#pour-d%C3%A9marrer-avec-votre-printrbot)
-1. [Les différents filaments](#les-diff%C3%A9rents-filaments)
+1. [Les différents filaments - Températures et calcul poids-longueur](#les-diff%C3%A9rents-filaments)
 1. [Les upgrades printrbot possibles](#les-upgrades-printrbot-possibles)
 1. [Bonnes pratiques](#best-practices---liens)
 1. [Quelques astuces concrètes](#quelques-astuces-concr%C3%A8tes)
