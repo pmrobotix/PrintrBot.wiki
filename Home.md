@@ -12,7 +12,7 @@
 
 # Imprimante 3D - Qu'est-ce que c'est ?
 
-Nous avons acheté :
+Nous avons testé :
 * une PrintrBot simple en métal avec plateau chauffant
 
 <img src="http://3k8g8c3p564l1zjnb621d3aoii6.wpengine.netdna-cdn.com/wp-content/uploads/2014/10/B00XY76YE2.jpg" width="300">
