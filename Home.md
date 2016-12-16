@@ -40,9 +40,14 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
 * Download : http://www.repetier.com/downloads/
 * Tutoriaux : http://www.repetier.com/tutorials/
 
-## Octoprint (using a Raspberry Pi)
+## Repetier server (also using a Raspberry Pi (version armel)
+* Download : https://www.repetier-server.com/download-repetier-server/
+* Tutoriaux : https://electronicgeektips.wordpress.com/tutorial-step-by-step-installation-of-repetier-server-on-raspberry-pi-2/
+
+## Octoprint (also using a Raspberry Pi)
 * Download : http://octoprint.org/
 * Tutoriaux : http://www.tested.com/tech/3d-printing/464412-setting-3d-print-server-printrbot-simple-metal-using-octopi/
+
 
 ## Simplify3D (payant)
 * Download : https://www.simplify3d.com/
@@ -62,7 +67,7 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
 
 
 # Pour démarrer avec votre PrintrBot
-* Getting Started Guide [https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf](https://printrbot.com/wp-content/uploads/2013/06/Getting-Started-Guide.pdf)
+* Getting Started Guide [http://printrbot.com/project/simple-metal/](http://printrbot.com/project/simple-metal/)
 * Printrbot Simple (Model 1403) [https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-](https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-)
 
 # Les différents filaments
