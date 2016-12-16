@@ -67,9 +67,20 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
 
 
 # Pour démarrer avec votre PrintrBot
-* Getting Started Guide [http://printrbot.com/project/simple-metal/](http://printrbot.com/project/simple-metal/)
-* Printrbot Simple Metal (Model 1403) [https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-](https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-)
-* Printrbot Metal Plus : [http://bulbzone.net/guide-de-demarrage-printrbot-plus/](http://bulbzone.net/guide-de-demarrage-printrbot-plus/)
+* Getting Started Guide 
+
+[http://printrbot.com/project/simple-metal/](http://printrbot.com/project/simple-metal/)
+
+* Printrbot Simple Metal (Model 1403) 
+
+[https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-]
+(https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-)
+
+[http://bulbzone.net/guide-de-demarrage-printrbot-simple/](http://bulbzone.net/guide-de-demarrage-printrbot-simple/)
+
+* Printrbot Metal Plus
+
+[http://bulbzone.net/guide-de-demarrage-printrbot-plus/](http://bulbzone.net/guide-de-demarrage-printrbot-plus/)
 
 
 # Les différents filaments
