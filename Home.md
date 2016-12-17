@@ -173,8 +173,22 @@ Horizontal Size Compensation
 
 
 # Quelques astuces concrètes
-* Toujours effectuer une origine (home) de tous les axes (X Y Z) à chaque démarrage. Ceci peut être ajouté dans le gcode de démarrage (start gcode).
+* Toujours effectuer une origine (home) de tous les axes (X Y Z) à chaque démarrage. Ceci peut être ajouté dans le gcode de démarrage (start gcode), ainsi qu'ajouter un ajustement du plateau sur 3 points (auto bed leveling/compensation with G29).
 
+Voici un exemple:
+
+```
+G28 X0 Y0 Z0; home X, Y and Z axes
+
+G29 ; auto bed leveling
+
+G1 Z10 F1200; 
+G1 X120 Y5 Z0.3 F1200; remove extra 
+G92 E0; reset extrusion distance
+G1 E8;
+G92 E0; reset extrusion distance
+G1 E-2; retract
+```
 
 # Comment lisser les pièces ?
 TODO
