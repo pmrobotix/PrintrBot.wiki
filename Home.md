@@ -40,9 +40,9 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
 * Download : http://www.repetier.com/downloads/
 * Tutoriaux : http://www.repetier.com/tutorials/
 
-## Repetier server (also using a Raspberry Pi (version armel)
+## Repetier server ([also using a Raspberry Pi](Serveur-3D-avec-RPI) (version armel)
 * Download : https://www.repetier-server.com/download-repetier-server/
-* Tutoriaux : https://electronicgeektips.wordpress.com/tutorial-step-by-step-installation-of-repetier-server-on-raspberry-pi-2/
+* Tutoriaux : [Créer un serveur d'impression 3D](Serveur-3D-avec-RPI)
 
 ## Octoprint (also using a Raspberry Pi)
 * Download : http://octoprint.org/
@@ -196,7 +196,8 @@ TODO
 # Créer vos fichiers 3D
 
 * [Autodesk Fusion 360](Autodesk-Fusion-360)
-TODO
+* [Meshmixer](http://www.meshmixer.com/)
+* [Autodesk 123Design](http://www.123dapp.com/design)
 
 # Références 
 ## vers les sites d'objets 3D (fichiers stl)
