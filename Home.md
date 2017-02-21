@@ -76,11 +76,11 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
 [https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-]
 (https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-)
 
-[http://bulbzone.net/guide-de-demarrage-printrbot-simple/](http://bulbzone.net/guide-de-demarrage-printrbot-simple/)
+[http://learn.bulbzone.net/guides/guide-de-demarrage-printrbot-simple/](http://learn.bulbzone.net/guides/guide-de-demarrage-printrbot-simple/)
 
 * Printrbot Metal Plus
 
-[http://bulbzone.net/guide-de-demarrage-printrbot-plus/](http://bulbzone.net/guide-de-demarrage-printrbot-plus/)
+[http://learn.bulbzone.net/guides/guide-de-demarrage-printrbot-plus/](http://learn.bulbzone.net/guides/guide-de-demarrage-printrbot-plus/)
 
 
 # Les différents filaments
