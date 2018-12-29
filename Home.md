@@ -208,7 +208,9 @@ G1 E-2; retract
 ```
 
 # Comment lisser les pièces ?
-TODO
+
+ * Heliox - Comment lisser des impressions 3D en PLA ? (https://www.youtube.com/watch?v=0oXsnx59KO0)
+ * Heliox - Lisser ses impressions 3D à l'acétone. Résultat magnifique ! (https://www.youtube.com/watch?v=jkiiuZFGavs)
 
 # Créer vos fichiers 3D
 
@@ -229,4 +231,4 @@ TODO
 ## Autres
 * [Aide pour github wiki](https://guides.github.com/features/mastering-markdown/)
 * [Comment-choisir-son-filament-pour-son-imprimante-3d](http://www.additiverse.com/actualites/2015-01-18/comment-choisir-son-filament-pour-son-imprimante-3d)
-* [Wiki G-Code reference](http://reprap.org/wiki/G-code)
+* [Marlin Wiki G-Code reference](http://reprap.org/wiki/G-code)
