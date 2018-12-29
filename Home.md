@@ -88,8 +88,14 @@ Klipper uses an "iterative solver" to calculate precise step times from simple k
 (https://bilbycnc.freshdesk.com/support/solutions/articles/3000053237-re-flashing-the-firmware-printrbot-)
 (http://www.printrbottalk.com/wiki/index.php?title=Firmware_Update)
 
- * 
+ * G-Codes with Klipper
+(https://github.com/KevinOConnor/klipper/blob/master/docs/G-Codes.md)
 
+ * les configs Klipper pour els différentes imprimantes
+(https://github.com/KevinOConnor/klipper/tree/master/config)
+
+ * Issues on-going
+(https://github.com/KevinOConnor/klipper/issues)
 
 # Les différents filaments
 ## Les types de filaments
