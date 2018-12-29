@@ -85,6 +85,9 @@ Klipper uses an "iterative solver" to calculate precise step times from simple k
 (https://github.com/KevinOConnor/klipper/blob/master/docs/Features.md)
 
  * How to flash the Printrboard (revision F)
+PDF link : (https://drive.google.com/file/d/1Vdz23OBARICM-vG-93YMg2JaBa5ySn9t/view?usp=sharing)
+
+Références:
 (https://bilbycnc.freshdesk.com/support/solutions/articles/3000053237-re-flashing-the-firmware-printrbot-)
 (http://www.printrbottalk.com/wiki/index.php?title=Firmware_Update)
 
