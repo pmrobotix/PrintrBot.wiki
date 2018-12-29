@@ -14,21 +14,11 @@
 
 Nous avons testé :
 * une PrintrBot simple en métal avec plateau chauffant
-
-<img src="http://3k8g8c3p564l1zjnb621d3aoii6.wpengine.netdna-cdn.com/wp-content/uploads/2014/10/B00XY76YE2.jpg" width="300">
-
-* une PrintrBot Plus en métal avec plateau chauffant
-
-<img src="https://pmrobotix.github.io/wiki-images/PrintrBotPlus-2-378x378.jpg" width="300">
-<img src="https://pmrobotix.github.io/wiki-images/Plus-1504-Heated-Bed-Front1-510x510.jpg" width="300">
+* une PrintrBot Plus en métal avec plateau chauffant que nous utilisons avec Octoprint sur une Raspberry Pi 3 et avons changer le firmware Marlin par Klipper qui permet d'augmenter les vitesses d'impression.
 
 et voici ci-dessous toutes les informations que nous avons pu récolter au fur et à mesure de nos tests.
 
-* [Lien d'achat vers Bulbzone.net](http://bulbzone.net/boutique/impression3d/imprimante-3d/printrbot-simple-metal-assemblee-avec-plateau-chauffant/)
 * [Lien vers le site constructeur](http://printrbot.com/product-category/3d-printers/simple-metal/)
-
-# Avant d'acheter une imprimante 3D
-[http://printrbot.com/2015/06/02/before-you-buy-a-printrbot/](http://printrbot.com/2015/06/02/before-you-buy-a-printrbot/)
 
 # Les logiciels pour imprimante 3D
 ## Cura (gratuit)
@@ -48,7 +38,6 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
 * Download : http://octoprint.org/
 * Tutoriaux : http://www.tested.com/tech/3d-printing/464412-setting-3d-print-server-printrbot-simple-metal-using-octopi/
 
-
 ## Simplify3D (payant)
 * Download : https://www.simplify3d.com/
 * Définition des paramètres : http://jinschoi.github.io/simplify3d-docs
@@ -66,21 +55,16 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
  * Le mode d'impression "vase" : Layer > Single outline corkscrew printing mode
 
 
-# Pour démarrer avec votre PrintrBot
+# Pour démarrer avec PrintrBot
 * Getting Started Guide 
-
-[http://printrbot.com/project/simple-metal/](http://printrbot.com/project/simple-metal/)
-
+(https://github.com/Printrbot/)
 * Printrbot Simple Metal (Model 1403) 
+* Printrbot Metal Plus 
 
-[https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-]
-(https://printrbot.zendesk.com/hc/en-us/sections/200777094-Printrbot-Simple-Model-1403-)
 
-[http://learn.bulbzone.net/guides/guide-de-demarrage-printrbot-simple/](http://learn.bulbzone.net/guides/guide-de-demarrage-printrbot-simple/)
+#Nous utilisons maintenant klipper
+ * [Klipper](https://github.com/KevinOConnor/klipper)
 
-* Printrbot Metal Plus
-
-[http://learn.bulbzone.net/guides/guide-de-demarrage-printrbot-plus/](http://learn.bulbzone.net/guides/guide-de-demarrage-printrbot-plus/)
 
 
 # Les différents filaments
