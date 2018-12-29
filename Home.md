@@ -63,9 +63,15 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
 * Printrbot Simple Metal (Model 1403) 
 * Printrbot Metal Plus 
 
+# Nous utilisons donc un serveur Octoprint
+ * Tutoriel installer OctoPrint avec extinction automatique de l'imprimante 3D (Heliox)
+(https://www.youtube.com/watch?v=jDdAI6LJ_cU&feature=youtu.be)
 
-#Nous utilisons maintenant klipper
+
+# Nous utilisons maintenant klipper qu'il faut installer et compiler sur la raspberry pi
  * [Klipper](https://github.com/KevinOConnor/klipper)
+
+ * [Installer Klipper](https://github.com/KevinOConnor/klipper/blob/master/docs/Installation.md)
 
  * Klipper has several compelling features:
 
@@ -114,6 +120,7 @@ Références:
 * **ABS**, acrylonitrile butadiène styrène ou ABS est un polymère thermoplastique présentant une bonne tenue aux chocs, relativement rigide, léger et pouvant être moulé.
 * Spéciaux
   * **Ninjaflex TPE (élastomère thermoplastique)**, très souple, les impressions 3D en TPE peuvent facilement être pliées, elles reviendront à leur forme initiale.
+ * **PETG** TODO
 
 Une liste plus complète est disponible ici : [Choisir son filament](http://www.additiverse.com/actualites/2015-01-18/comment-choisir-son-filament-pour-son-imprimante-3d)
 
@@ -127,6 +134,7 @@ Type de filament | Couleur | Température recommendée | Plage de température |
 [**PLA + PHA**](http://colorfabb.com/pla-pha) | Toutes couleurs | 190c | 190c - 210c | Vitesse d’impression: 40 - 100 mm/s ; Température plateau chauffant: 50-60C 
 [**PLA + fibre de carbon**](http://colorfabb.com/xt-cf20) | Noir | 245c | 240c - 260c | - 
 [**TPE Ninjaflex Semiflex**](http://bulbzone.net/boutique/filament/3852/) | Noir "Midnight" | 215c | 210 - 225c | Vitesse d’impression : 30 mm/s ; Température plateau chauffant: 20-50C 
+**PETG** : TODO
 
 ## Calcul poids-longueur
 _[Référence et calcul de votre longueur restante](http://www.filimprimante3d.fr/content/10-longueur-des-filaments)_
