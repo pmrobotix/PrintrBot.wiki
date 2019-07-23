@@ -21,6 +21,8 @@ Nous utilisons maintenant klipper qu'il faut installer et compiler sur la raspbe
 
  * [Installer Klipper](https://github.com/KevinOConnor/klipper/blob/master/docs/Installation.md)
 
+ * [Tuto installation et configuration de Klipper par lesimprimantes3d.fr](https://www.lesimprimantes3d.fr/forum/topic/20330-tuto-installer-et-configurer-klipper/)
+
  * Klipper has several compelling features:
 
 High precision stepper movement. Klipper utilizes an application processor (such as a low-cost Raspberry Pi) when calculating printer movements. The application processor determines when to step each stepper motor, it compresses those events, transmits them to the micro-controller, and then the micro-controller executes each event at the requested time. Each stepper event is scheduled with a precision of 25 micro-seconds or better. The software does not use kinematic estimations (such as the Bresenham algorithm) - instead it calculates precise step times based on the physics of acceleration and the physics of the machine kinematics. More precise stepper movement translates to quieter and more stable printer operation.
