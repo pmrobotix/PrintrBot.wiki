@@ -66,6 +66,7 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
 # Nous utilisons donc un serveur Octoprint
  * Tutoriel installer OctoPrint avec extinction automatique de l'imprimante 3D (Heliox)
 (https://www.youtube.com/watch?v=jDdAI6LJ_cU&feature=youtu.be)
+ * Et [une Raspberry pi 3 pour héberger octoprint et klipper](Serveur-3D-avec-RPI)
 
 
 # Nous utilisons maintenant klipper qu'il faut installer et compiler sur la raspberry pi
