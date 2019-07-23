@@ -13,12 +13,17 @@
 # Imprimante 3D - Qu'est-ce que c'est ?
 
 Nous avons testé :
-* une PrintrBot simple en métal avec plateau chauffant
+* une PrintrBot simple en métal avec plateau chauffant ; [Lien vers le site constructeur](http://printrbot.com/product-category/3d-printers/simple-metal/)
 * une PrintrBot Plus en métal avec plateau chauffant que nous utilisons avec Octoprint sur une Raspberry Pi 3 et avons changer le firmware Marlin par Klipper qui permet d'augmenter les vitesses d'impression.
 
 et voici ci-dessous toutes les informations que nous avons pu récolter au fur et à mesure de nos tests.
 
-* [Lien vers le site constructeur](http://printrbot.com/product-category/3d-printers/simple-metal/)
+
+# Nous utilisons actuellement un serveur Octoprint avec Klipper
+ * Et [une Raspberry pi 3 pour héberger octoprint et klipper](Serveur-3D-avec-RPI)
+
+
+
 
 # Les logiciels pour imprimante 3D
 
@@ -64,11 +69,6 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
 
 * Printrbot Simple Metal (Model 1403) 
 * Printrbot Metal Plus 
-
-# Nous utilisons donc un serveur Octoprint
- * Tutoriel installer OctoPrint avec extinction automatique de l'imprimante 3D (Heliox)
-(https://www.youtube.com/watch?v=jDdAI6LJ_cU&feature=youtu.be)
- * Et [une Raspberry pi 3 pour héberger octoprint et klipper](Serveur-3D-avec-RPI)
 
 
 
