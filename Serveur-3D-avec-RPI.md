@@ -10,7 +10,8 @@
 # Octoprint (also using a Raspberry Pi)
 * Download : http://octoprint.org/
 * Tutoriaux : http://www.tested.com/tech/3d-printing/464412-setting-3d-print-server-printrbot-simple-metal-using-octopi/
-
+ * Tutoriel installer OctoPrint avec extinction automatique de l'imprimante 3D (Heliox)
+(https://www.youtube.com/watch?v=jDdAI6LJ_cU&feature=youtu.be)
 
 # Klipper
 
