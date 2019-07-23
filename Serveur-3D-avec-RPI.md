@@ -1,6 +1,17 @@
 
 
-# Nous utilisons maintenant klipper qu'il faut installer et compiler sur la raspberry pi
+# Préférez utiliser le système de fichier f2fs 
+
+* Objectif : obtenir un maximum de vitesse d'accès sur la carte SD
+
+* [howto_ext4_to_f2fs_root_partition_raspi](http://whitehorseplanet.org/gate/topics/documentation/public/howto_ext4_to_f2fs_root_partition_raspi.html)
+
+
+
+# Klipper
+
+Nous utilisons maintenant klipper qu'il faut installer et compiler sur la raspberry pi.
+
  * [Klipper](https://github.com/KevinOConnor/klipper)
 
  * [Installer Klipper](https://github.com/KevinOConnor/klipper/blob/master/docs/Installation.md)
@@ -38,14 +49,6 @@ Références:
  * Issues on-going
 (https://github.com/KevinOConnor/klipper/issues)
 
-
-
-
-# Préférez utiliser le système de fichier f2fs 
-
-* Objectif : obtenir un maximum de vitesse d'accès sur la carte SD
-
-* [howto_ext4_to_f2fs_root_partition_raspi](http://whitehorseplanet.org/gate/topics/documentation/public/howto_ext4_to_f2fs_root_partition_raspi.html)
 
 
 # Installation de Repetier-server (anciennement)
