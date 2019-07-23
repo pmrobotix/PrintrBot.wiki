@@ -7,6 +7,10 @@
 * [howto_ext4_to_f2fs_root_partition_raspi](http://whitehorseplanet.org/gate/topics/documentation/public/howto_ext4_to_f2fs_root_partition_raspi.html)
 
 
+# Octoprint (also using a Raspberry Pi)
+* Download : http://octoprint.org/
+* Tutoriaux : http://www.tested.com/tech/3d-printing/464412-setting-3d-print-server-printrbot-simple-metal-using-octopi/
+
 
 # Klipper
 
