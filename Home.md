@@ -152,6 +152,60 @@ _Attention: le poids de la bobine à tendance à les écraser_
 * Embouts de diamètre différents : [http://printrbot.com/shop/tip-6-pack/](http://printrbot.com/shop/tip-6-pack/)
 
 # Quelques explications utiles
+
+ * [configs Printrbot](https://docs.google.com/spreadsheets/d/1FntcZTm4M7FzUf9ej9DEmRYf1LaH76J8TU3VzK3Ox8g/pubhtml
+```
+Plus 1504
+
+echo:Steps per unit:
+echo: M92 X80.00 Y80.00 Z2020.00 E96.00
+echo:Maximum feedrates (mm/s):
+echo: M203 X100.00 Y100.00 Z5.00 E14.00
+echo:Maximum Acceleration (mm/s2):	
+echo: M201 X2000 Y2000 Z30 E10000
+echo:Acceleration: S=acceleration, T=retract acceleration
+echo: M204 S3000.00 T3000.00
+echo:Advanced variables: S=Min feedrate (mm/s), T=Min travel feedrate (mm/s), B=minimum segment time (ms), X=maximum XY jerk (mm/s), Z=maximum Z jerk (mm/s), E=maximum E jerk (mm/s)
+echo: M205 S0.00 T0.00 B20000 X20.00 Z0.40 E5.00
+echo:Home offset (mm):
+echo: M206 X0.00 Y0.00 Z0.00
+echo:PID settings:
+echo: M301 P22.20 I1.08 D114.00
+echo:Min position (mm):
+echo: M210 X0.00 Y0.00 Z0.00
+echo:Max position (mm):
+echo: M211 X250.00 Y250.00 Z265.00	
+echo:Bed probe offset (mm):
+echo: M212 X20.00 Y0.00 Z0.00
+```
+
+```
+Simple 1403
+
+echo:Steps per unit:
+M92 X80.00 Y80.00 Z2020.00 E96.00
+echo:Maximum feedrates (mm/s):
+echo: M203 X125.00 Y125.00 Z5.00 E14.00
+echo:Maximum Acceleration (mm/s2):
+echo: M201 X2000 Y2000 Z30 E10000
+echo:Acceleration: S=acceleration, T=retract acceleration
+echo: M204 S3000.00 T3000.00
+echo:Advanced variables: S=Min feedrate (mm/s), T=Min travel feedrate (mm/s), B=minimum segment time (ms), X=maximum XY jerk (mm/s), Z=maximum Z jerk (mm/s), E=maximum E jerk (mm/s)	
+echo: M205 S0.00 T0.00 B20000 X20.00 Z0.40 E5.00
+echo:Home offset (mm):
+echo: M206 X0.00 Y0.00 Z0.00
+echo:PID settings:
+echo: M301 P22.20 I1.08 D114.00
+echo:Min position (mm):
+echo: M210 X0.00 Y0.00 Z0.00
+echo:Max position (mm):
+echo: M211 X152.40 Y152.40 Z152.40
+echo:Bed probe offset (mm):
+echo: M212 X10.00 Y0.00 Z0.00	
+```
+
+
+
 TODO
 auto leveling
 start end gcode
