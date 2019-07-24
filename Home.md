@@ -155,7 +155,7 @@ _Attention: le poids de la bobine à tendance à les écraser_
 
  * [configs Printrbot](https://docs.google.com/spreadsheets/d/1FntcZTm4M7FzUf9ej9DEmRYf1LaH76J8TU3VzK3Ox8g/pubhtml
 ```
-Plus 1504
+Plus 1504 MARLIN Config
 
 echo:Steps per unit:
 echo: M92 X80.00 Y80.00 Z2020.00 E96.00
@@ -180,7 +180,7 @@ echo: M212 X20.00 Y0.00 Z0.00
 ```
 
 ```
-Simple 1403
+Simple 1403 MARLIN Config
 
 echo:Steps per unit:
 M92 X80.00 Y80.00 Z2020.00 E96.00
