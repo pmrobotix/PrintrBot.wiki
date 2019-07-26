@@ -68,7 +68,7 @@ et voici ci-dessous toutes les informations que nous avons pu récolter au fur e
 (https://reprap.org/wiki/Printrboard)
 
 * Printrbot Simple Metal (Model 1403) 
-* Printrbot Metal Plus 
+* Printrbot Metal Plus (Model 1504)
 
 
 
