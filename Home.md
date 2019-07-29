@@ -212,6 +212,7 @@ start end gcode
 Horizontal Size Compensation
 
 # Best practices - liens
+* [https://www.simplify3d.com/support/print-quality-troubleshooting/](https://www.simplify3d.com/support/print-quality-troubleshooting/)
 * [how-to-succeed-when-printing-in-pla](http://www.matterhackers.com/articles/how-to-succeed-when-printing-in-pla)
 * [30-getting-better-prints](http://support.3dverkstan.se/article/30-getting-better-prints)
 * [Réussir la première couche](https://www.simplify3d.com/support/tutorials/perfecting-the-first-layer/)
